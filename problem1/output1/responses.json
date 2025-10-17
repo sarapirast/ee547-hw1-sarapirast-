@@ -1,0 +1,74 @@
+[
+    {
+        "url": "http://httpbin.org/status/200",
+        "status_code": 200,
+        "response_time_ms": 2875.582282999858,
+        "content_length": 0,
+        "word_count": 0,
+        "timestamp": "2025-10-15T05:34:40.165Z",
+        "error": null
+    },
+    {
+        "url": "http://httpbin.org/delay/2",
+        "status_code": 200,
+        "response_time_ms": 6488.555926999652,
+        "content_length": 325,
+        "word_count": null,
+        "timestamp": "2025-10-15T05:34:43.066Z",
+        "error": null
+    },
+    {
+        "url": "http://httpbin.org/status/404",
+        "status_code": 502,
+        "response_time_ms": 1949.6082120003848,
+        "content_length": 0,
+        "word_count": null,
+        "timestamp": "2025-10-15T05:34:49.555Z",
+        "error": "Bad Gateway"
+    },
+    {
+        "url": "http://httpbin.org/json",
+        "status_code": 200,
+        "response_time_ms": 376.92913499995484,
+        "content_length": 429,
+        "word_count": null,
+        "timestamp": "2025-10-15T05:34:51.505Z",
+        "error": null
+    },
+    {
+        "url": "http://httpbin.org/html",
+        "status_code": 200,
+        "response_time_ms": 400.66702800049825,
+        "content_length": 3741,
+        "word_count": 638,
+        "timestamp": "2025-10-15T05:34:51.882Z",
+        "error": null
+    },
+    {
+        "url": "https://www.example.com",
+        "status_code": 200,
+        "response_time_ms": 191.99545600076817,
+        "content_length": 513,
+        "word_count": 87,
+        "timestamp": "2025-10-15T05:34:52.282Z",
+        "error": null
+    },
+    {
+        "url": "http://httpbin.org/status/500",
+        "status_code": 500,
+        "response_time_ms": 2276.462394000191,
+        "content_length": 0,
+        "word_count": null,
+        "timestamp": "2025-10-15T05:34:52.474Z",
+        "error": "INTERNAL SERVER ERROR"
+    },
+    {
+        "url": "http://invalid.url.that.does.not.exist.com",
+        "status_code": null,
+        "response_time_ms": 74.04804099951434,
+        "content_length": 0,
+        "word_count": null,
+        "timestamp": "2025-10-15T05:34:54.754Z",
+        "error": "[Errno -2] Name or service not known"
+    }
+]

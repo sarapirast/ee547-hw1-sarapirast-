@@ -1,0 +1,13 @@
+[2025-10-16T07:32:13.065Z] Starting ArXiv query: [cat:cs.LG]
+[2025-10-16T07:32:13.557Z] Fetched [10] results from ArXiv API
+[2025-10-16T07:32:13.558Z] Processing paper: [9905014v1]
+[2025-10-16T07:32:13.559Z] Processing paper: [9905015v1]
+[2025-10-16T07:32:13.560Z] Processing paper: [0001004v1]
+[2025-10-16T07:32:13.560Z] Processing paper: [0002006v1]
+[2025-10-16T07:32:13.561Z] Processing paper: [0009001v3]
+[2025-10-16T07:32:13.562Z] Processing paper: [0009007v1]
+[2025-10-16T07:32:13.563Z] Processing paper: [0011032v1]
+[2025-10-16T07:32:13.564Z] Processing paper: [0011044v1]
+[2025-10-16T07:32:13.565Z] Processing paper: [0103003v1]
+[2025-10-16T07:32:13.566Z] Processing paper: [0110036v1]
+[2025-10-16T07:32:13.568Z] Completed processing: [10] papers in [0.50] seconds

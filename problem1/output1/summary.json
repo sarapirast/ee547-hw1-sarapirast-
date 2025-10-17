@@ -1,0 +1,15 @@
+{
+    "total_urls": 8,
+    "successful_requests": 5,
+    "failed_requests": 3,
+    "average_response_time_ms": 1829.2310595001027,
+    "total_bytes_downloaded": 5008,
+    "status_code_distribution": {
+        "200": 5,
+        "502": 1,
+        "500": 1,
+        "None": 1
+    },
+    "processing_start": "2025-10-15T05:34:40.164Z",
+    "processing_end": "2025-10-15T05:34:54.830Z"
+}

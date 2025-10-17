@@ -1,0 +1,397 @@
+{
+    "query": "ti:transformer",
+    "papers_processed": 10,
+    "processing_timestamp": "2025-10-16T07:51:27.154Z",
+    "corpus_stats": {
+        "total_abstracts": 10,
+        "total_words": 1120,
+        "unique_words_global": 486,
+        "avg_abstract_length": 112.0,
+        "longest_abstract_words": 220,
+        "shortest_abstract_words": 15
+    },
+    "top_50_words": [
+        {
+            "word": "models",
+            "frequency": 15,
+            "documents": 4
+        },
+        {
+            "word": "transformer",
+            "frequency": 11,
+            "documents": 3
+        },
+        {
+            "word": "model",
+            "frequency": 10,
+            "documents": 4
+        },
+        {
+            "word": "transformation",
+            "frequency": 10,
+            "documents": 4
+        },
+        {
+            "word": "action",
+            "frequency": 9,
+            "documents": 1
+        },
+        {
+            "word": "eg",
+            "frequency": 7,
+            "documents": 3
+        },
+        {
+            "word": "tint",
+            "frequency": 6,
+            "documents": 1
+        },
+        {
+            "word": "visual",
+            "frequency": 6,
+            "documents": 1
+        },
+        {
+            "word": "conditional",
+            "frequency": 5,
+            "documents": 1
+        },
+        {
+            "word": "new",
+            "frequency": 5,
+            "documents": 3
+        },
+        {
+            "word": "our",
+            "frequency": 5,
+            "documents": 2
+        },
+        {
+            "word": "generation",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "group",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "inference",
+            "frequency": 4,
+            "documents": 2
+        },
+        {
+            "word": "language",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "learning",
+            "frequency": 4,
+            "documents": 4
+        },
+        {
+            "word": "local",
+            "frequency": 4,
+            "documents": 2
+        },
+        {
+            "word": "patches",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "performance",
+            "frequency": 4,
+            "documents": 4
+        },
+        {
+            "word": "propose",
+            "frequency": 4,
+            "documents": 4
+        },
+        {
+            "word": "quantum",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "sequence",
+            "frequency": 4,
+            "documents": 1
+        },
+        {
+            "word": "space",
+            "frequency": 4,
+            "documents": 3
+        },
+        {
+            "word": "transform",
+            "frequency": 4,
+            "documents": 2
+        },
+        {
+            "word": "architecture",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "attention",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "available",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "based",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "calculus",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "changes",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "construction",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "covariant",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "digroup",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "distributions",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "experiments",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "features",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "function",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "functional",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "further",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "internal",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "introduce",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "large",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "like",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "many",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "novel",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "paper",
+            "frequency": 3,
+            "documents": 3
+        },
+        {
+            "word": "pre-trained",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "regression",
+            "frequency": 3,
+            "documents": 1
+        },
+        {
+            "word": "representation",
+            "frequency": 3,
+            "documents": 2
+        },
+        {
+            "word": "representations",
+            "frequency": 3,
+            "documents": 2
+        }
+    ],
+    "technical_terms": {
+        "uppercase_terms": [
+            "1D",
+            "Motivated",
+            "Transformer",
+            "These",
+            "OPT-125M",
+            "Since",
+            "What",
+            "httpsgiteecommindsporemodelstreemasterresearchcvTNT",
+            "To",
+            "JMLR",
+            "A",
+            "Modern",
+            "Keywords",
+            "Experiments",
+            "It",
+            "Moebius",
+            "We",
+            "Levenshtein",
+            "Siamese",
+            "In",
+            "ImageNet",
+            "MLP",
+            "Fourier-Mukai",
+            "Hamilton-Jacobi",
+            "Berezin",
+            "Basically",
+            "Specifically",
+            "PyTorch",
+            "httpsgithubcomhuawei-noahCV-Backbones",
+            "For",
+            "Covariant",
+            "Based",
+            "Regression",
+            "HMDB51",
+            "Bohmian",
+            "ACT",
+            "Radon",
+            "iN",
+            "MindSpore",
+            "UCF101",
+            "Littlewood-Paley",
+            "TNT",
+            "ICL",
+            "Wavelets",
+            "Hardy",
+            "Features",
+            "Information",
+            "However",
+            "TinT",
+            "Banach",
+            "Meinshausen",
+            "Recent",
+            "There",
+            "Several",
+            "The",
+            "Unlike",
+            "H_2",
+            "V-E",
+            "This",
+            "More"
+        ],
+        "numeric_terms": [
+            "1D",
+            "4times4",
+            "2",
+            "beta2",
+            "HMDB51",
+            "16times16",
+            "OPT-125M",
+            "125",
+            "sqrt1-beta2",
+            "17",
+            "H_2",
+            "4-16",
+            "815",
+            "UCF101",
+            "2006",
+            "2-layer",
+            "top-1"
+        ],
+        "hyphenated_terms": [
+            "much-improved",
+            "OPT-125M",
+            "step-by-step",
+            "sqrt1-beta2",
+            "4-16",
+            "model-based",
+            "cross-category",
+            "end-to-end",
+            "one-step",
+            "Fourier-Mukai",
+            "Hamilton-Jacobi",
+            "fine-tuning",
+            "httpsgithubcomhuawei-noahCV-Backbones",
+            "in-context",
+            "top-1",
+            "forest-type",
+            "fine-tune",
+            "high-level",
+            "Littlewood-Paley",
+            "pre-trained",
+            "post-editing",
+            "2-layer",
+            "state-of-the-art",
+            "V-E",
+            "non-relativistic"
+        ]
+    },
+    "category_distribution": {
+        "cs.CV": 2,
+        "cs.AI": 1,
+        "cs.CL": 2,
+        "cs.LG": 2,
+        "hep-th": 2,
+        "gr-qc": 1,
+        "quant-ph": 1,
+        "math.GR": 1,
+        "math.RA": 1,
+        "20N05, 20N99": 1,
+        "math.FA": 1,
+        "math.CV": 1,
+        "math.RT": 1,
+        "43A85, 32M99, 43A32, 46E10, 47A60, 47A67, 47C99, 81R30": 1,
+        "math.AG": 1,
+        "cs.GR": 1,
+        "math.DG": 1,
+        "53C44": 1,
+        "stat.ME": 1,
+        "stat.ML": 1
+    }
+}

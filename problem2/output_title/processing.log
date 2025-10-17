@@ -1,0 +1,13 @@
+[2025-10-16T07:51:27.043Z] Starting ArXiv query: [ti:transformer]
+[2025-10-16T07:51:27.148Z] Fetched [10] results from ArXiv API
+[2025-10-16T07:51:27.148Z] Processing paper: [2103.00112v3]
+[2025-10-16T07:51:27.149Z] Processing paper: [2307.01189v2]
+[2025-10-16T07:51:27.150Z] Processing paper: [9801033v2]
+[2025-10-16T07:51:27.150Z] Processing paper: [0409265v1]
+[2025-10-16T07:51:27.150Z] Processing paper: [1011.3947v2]
+[2025-10-16T07:51:27.151Z] Processing paper: [1510.05025v1]
+[2025-10-16T07:51:27.151Z] Processing paper: [1512.00795v2]
+[2025-10-16T07:51:27.152Z] Processing paper: [1608.03898v1]
+[2025-10-16T07:51:27.152Z] Processing paper: [1701.02110v2]
+[2025-10-16T07:51:27.153Z] Processing paper: [1905.11006v2]
+[2025-10-16T07:51:27.154Z] Completed processing: [10] papers in [0.11] seconds
